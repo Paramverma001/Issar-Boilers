@@ -1,0 +1,1304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Issar Boilers · industrial excellence</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Playfair Display (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* refined palette */
+    :root {
+      --red: #b22234;
+      --black: #1a1a1a;
+      --gray-100: #f8f9fa;
+      --gray-200: #e9ecef;
+      --gray-600: #6c757d;
+    }
+
+    /* headings */
+    h1, h2, h3, h4, .headline {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      color: var(--black);
+      margin-bottom: 1.5rem;
+      position: relative;
+      display: inline-block;
+    }
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 80px;
+      height: 3px;
+      background: var(--red);
+    }
+
+    /* top bar */
+    .top-bar {
+      background: var(--black);
+      color: #e0e0e0;
+      padding: 0.6rem 0;
+      border-bottom: 2px solid var(--red);
+      position: relative;
+      z-index: 10;
+    }
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+    .top-bar a {
+      color: #e0e0e0;
+      text-decoration: none;
+      margin-right: 1.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+      font-size: 0.9rem;
+    }
+    .top-bar a:hover {
+      color: var(--red);
+    }
+    .top-bar i {
+      color: var(--red);
+    }
+    .gst-pill {
+      background: var(--red);
+      color: white;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* navbar with logo space */
+    .navbar {
+      background: white;
+      border-bottom: 1px solid var(--gray-200);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 0.8rem 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .logo-image {
+      height: 50px;
+      width: auto;
+      max-width: 150px;
+      object-fit: contain;
+    }
+    .logo-text h1 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--black);
+      line-height: 1.2;
+    }
+    .logo-text .est {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--gray-600);
+      border-left: 2px solid var(--red);
+      padding-left: 0.8rem;
+    }
+
+    /* mobile-friendly navigation */
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      align-items: center;
+    }
+    .nav-links a {
+      padding: 0.5rem 1rem;
+      font-weight: 600;
+      color: var(--black);
+      text-decoration: none;
+      border-radius: 40px;
+      transition: all 0.2s;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover {
+      background: var(--gray-100);
+      color: var(--red);
+    }
+    .nav-links .active {
+      background: var(--black);
+      color: white !important;
+    }
+    .btn-contact-nav {
+      background: var(--red);
+      color: white !important;
+      padding: 0.5rem 1.5rem !important;
+      box-shadow: 0 4px 12px rgba(178,34,52,0.2);
+    }
+
+    /* hero section with video background */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: white;
+    }
+    .hero-media {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      object-fit: cover;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+    }
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .hero-content {
+      flex: 1 1 300px;
+    }
+
+    /* Hero logo styling */
+    .hero-logo {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(6px);
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      border-radius: 60px;
+      margin-bottom: 1.8rem;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .hero-logo-image {
+      max-height: 70px;
+      width: auto;
+      display: block;
+      filter: brightness(1.2); /* slightly brighten for dark background */
+    }
+
+    .hero-content h2 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: white;
+      border-bottom: none;
+      display: block;
+    }
+    .hero-content h2::after {
+      display: none;
+    }
+    .hero-highlight {
+      color: var(--red);
+      font-style: italic;
+      border-bottom: 3px solid var(--red);
+    }
+    .hero-content p {
+      font-size: 1.2rem;
+      color: #e0e0e0;
+      max-width: 550px;
+      margin: 1.5rem 0 2rem;
+    }
+    .hero-cta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--red);
+      color: white;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 20px -8px rgba(178,34,52,0.3);
+      transition: transform 0.2s;
+      text-decoration: none;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+    .btn-outline-light {
+      border: 2px solid white;
+      background: transparent;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      color: white;
+      transition: background 0.2s, color 0.2s;
+      text-decoration: none;
+    }
+    .btn-outline-light:hover {
+      background: white;
+      color: var(--black);
+    }
+    .hero-card {
+      flex: 1 1 280px;
+      background: var(--black);
+      color: white;
+      border-radius: 40px;
+      padding: 2rem 1.8rem;
+      box-shadow: 20px 20px 0 var(--red);
+      backdrop-filter: blur(5px);
+      background: rgba(26, 26, 26, 0.85);
+    }
+    .hero-card-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #333;
+      font-size: 0.95rem;
+    }
+    .hero-card-item:last-child { border-bottom: none; }
+    .hero-card-item .value {
+      font-weight: 600;
+      color: #f0a5a5;
+    }
+
+    /* about section */
+    .about-section {
+      padding: 4rem 0;
+      background: white;
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .about-text p {
+      font-size: 1.1rem;
+      color: var(--gray-600);
+      margin: 1.5rem 0 2rem;
+      line-height: 1.7;
+    }
+    .about-highlight {
+      background: var(--black);
+      color: white;
+      padding: 0.5rem 2rem;
+      border-radius: 50px;
+      display: inline-block;
+      border-left: 6px solid var(--red);
+    }
+    .firm-details {
+      background: var(--gray-100);
+      border-radius: 40px;
+      padding: 2rem;
+      border: 1px solid var(--gray-200);
+    }
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.8rem 0;
+      border-bottom: 1px dashed var(--gray-200);
+      font-size: 0.95rem;
+    }
+    .detail-row:last-child { border-bottom: none; }
+    .detail-row strong { color: var(--red); }
+
+    /* certifications section */
+    .certifications-section {
+      padding: 3rem 0;
+      background: white;
+      border-bottom: 1px solid var(--gray-200);
+      text-align: center;
+    }
+    .cert-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 3rem;
+      margin-top: 2rem;
+    }
+    .cert-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .cert-item img {
+      height: 60px;
+      width: auto;
+      filter: grayscale(0%);
+      transition: transform 0.2s;
+    }
+    .cert-item img:hover {
+      transform: scale(1.05);
+    }
+    .cert-item span {
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    /* carousel for products */
+    .carousel-container {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 2rem auto 3rem;
+      overflow: hidden;
+      border-radius: 30px;
+      box-shadow: 0 20px 30px -10px rgba(0,0,0,0.2);
+    }
+    .carousel-slides {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+    .carousel-slide {
+      min-width: 100%;
+      box-sizing: border-box;
+      position: relative;
+    }
+    .carousel-slide img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+    .carousel-caption {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(0,0,0,0.7);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 40px;
+      font-weight: 600;
+      border-left: 6px solid var(--red);
+    }
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      z-index: 10;
+      transition: background 0.2s;
+    }
+    .carousel-btn:hover {
+      background: var(--red);
+    }
+    .carousel-btn.prev {
+      left: 15px;
+    }
+    .carousel-btn.next {
+      right: 15px;
+    }
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 1rem;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--gray-200);
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .dot.active {
+      background: var(--red);
+    }
+
+    /* products section - tabular layout */
+    .products-section {
+      padding: 4rem 0;
+      background: var(--gray-100);
+    }
+    .product-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .product-table thead {
+      background: var(--black);
+      color: white;
+    }
+    .product-table th {
+      padding: 1rem;
+      text-align: left;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .product-table td {
+      padding: 1.2rem 1rem;
+      border-bottom: 1px solid var(--gray-200);
+      vertical-align: middle;
+    }
+    .product-table tbody tr:hover {
+      background: var(--gray-100);
+    }
+    .product-table .product-name {
+      font-weight: 700;
+      color: var(--black);
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .product-table .product-name i {
+      color: var(--red);
+      font-size: 1.5rem;
+    }
+    .product-table .product-specs {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.9rem;
+    }
+    .product-table .product-specs li {
+      margin-bottom: 0.3rem;
+      color: var(--gray-600);
+    }
+    .product-table .product-specs li strong {
+      color: var(--black);
+      font-weight: 600;
+    }
+    .btn-view {
+      background: var(--red);
+      color: white;
+      border: none;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-view:hover {
+      background: #9e1f2f;
+      transform: scale(1.02);
+    }
+
+    /* modal overlay */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s;
+    }
+    .modal-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .modal-content {
+      background: white;
+      border-radius: 48px;
+      max-width: 550px;
+      width: 90%;
+      padding: 2.5rem;
+      position: relative;
+      border: 2px solid var(--red);
+      box-shadow: 25px 25px 0 var(--black);
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+    .modal-close {
+      position: absolute;
+      top: 20px; right: 20px;
+      font-size: 2rem;
+      cursor: pointer;
+      color: var(--gray-600);
+      transition: color 0.2s;
+    }
+    .modal-close:hover {
+      color: var(--red);
+    }
+    .modal-icon {
+      font-size: 3.5rem;
+      color: var(--red);
+      margin-bottom: 1rem;
+    }
+    .modal-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 0.5rem;
+    }
+    .modal-badge {
+      background: var(--black);
+      color: white;
+      padding: 0.3rem 1.5rem;
+      border-radius: 40px;
+      display: inline-block;
+      margin: 0.8rem 0 1rem;
+      font-size: 0.9rem;
+    }
+    .modal-description {
+      color: var(--gray-600);
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .modal-specs {
+      background: var(--gray-100);
+      border-radius: 30px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border: 1px solid var(--gray-200);
+    }
+    .modal-specs p {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed var(--gray-200);
+      padding: 0.6rem 0;
+    }
+    .modal-specs p:last-child {
+      border-bottom: none;
+    }
+    .modal-specs span {
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    /* HSN section */
+    .hsn-section {
+      background: var(--black);
+      color: white;
+      padding: 3rem 0;
+      border-top: 4px solid var(--red);
+      border-bottom: 4px solid var(--red);
+    }
+    .hsn-flex {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .hsn-intro h3 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .hsn-code-list {
+      flex: 2;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.8rem;
+    }
+    .hsn-item {
+      background: #2a2a2a;
+      border-radius: 60px;
+      padding: 0.6rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      border: 1px solid #3d3d3d;
+      font-size: 0.9rem;
+    }
+    .hsn-pill {
+      background: var(--red);
+      color: white;
+      font-weight: 700;
+      font-family: monospace;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+    }
+
+    /* contact section with Google Map */
+    .contact-section {
+      padding: 4rem 0;
+      background: white;
+    }
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      background: var(--gray-100);
+      border-radius: 40px;
+      padding: 2rem;
+      border: 1px solid var(--gray-200);
+    }
+    .contact-details h3 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .contact-line {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      margin: 1.2rem 0;
+      font-size: 1rem;
+    }
+    .contact-line i {
+      color: var(--red);
+      font-size: 1.5rem;
+      min-width: 2rem;
+    }
+    .manager-card {
+      background: var(--black);
+      color: white;
+      border-radius: 60px;
+      padding: 1rem 1.8rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-top: 1rem;
+      border-left: 6px solid var(--red);
+    }
+    .contact-map {
+      background: var(--black);
+      border-radius: 40px;
+      padding: 1.5rem;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .contact-map iframe {
+      width: 100%;
+      height: 200px;
+      border-radius: 20px;
+      border: none;
+      margin-bottom: 1rem;
+    }
+    .contact-map a {
+      background: var(--red);
+      color: white;
+      text-decoration: none;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      margin-top: 1rem;
+      display: inline-block;
+    }
+
+    /* footer */
+    .footer {
+      background: var(--black);
+      color: #b0b0b0;
+      padding: 2rem 0;
+      text-align: center;
+      border-top: 4px solid var(--red);
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+      margin: 0 0.8rem;
+    }
+
+    /* mobile adjustments */
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 1rem;
+      }
+      h2 {
+        font-size: 2rem;
+      }
+      .hero-content h2 {
+        font-size: 2.2rem;
+      }
+      .top-bar .container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .top-bar a {
+        margin-right: 1rem;
+      }
+      .navbar .container {
+        justify-content: center;
+      }
+      .logo-area {
+        flex-direction: column;
+        text-align: center;
+      }
+      .logo-text .est {
+        border-left: none;
+        padding-left: 0;
+      }
+      .nav-links {
+        justify-content: center;
+      }
+      .hero-cta {
+        justify-content: center;
+      }
+      .hero-card {
+        box-shadow: 10px 10px 0 var(--red);
+      }
+      .cert-grid {
+        gap: 1.5rem;
+      }
+      .cert-item img {
+        height: 40px;
+      }
+      .carousel-slide img {
+        height: 250px;
+      }
+      .product-table thead {
+        display: none;
+      }
+      .product-table, .product-table tbody, .product-table tr, .product-table td {
+        display: block;
+        width: 100%;
+      }
+      .product-table tr {
+        margin-bottom: 1rem;
+        border: 1px solid var(--gray-200);
+        border-radius: 20px;
+        padding: 1rem;
+        background: white;
+      }
+      .product-table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px dashed var(--gray-200);
+        padding: 0.7rem 0;
+      }
+      .product-table td:last-child {
+        border-bottom: none;
+      }
+      .product-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: var(--black);
+        width: 40%;
+      }
+      .product-table .product-name {
+        display: flex;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- top bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div>
+        <a href="#"><i class="fas fa-phone-alt"></i> +91 98102 33699</a>
+        <a href="#"><i class="fas fa-envelope"></i> sales@issarboilers.co.in</a>
+        <span class="gst-pill"><i class="fas fa-certificate"></i> GST:06AANPI3120Q1ZI</span>
+      </div>
+      <div><i class="fas fa-calendar-alt"></i> Reg: 01-07-2017</div>
+    </div>
+  </div>
+
+  <!-- navbar with logo image -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo-area">
+        <!-- Replace src with your actual logo path -->
+        <img src="logo.png" alt="Issar Boilers Logo" class="logo-image">
+        <div class="logo-text">
+          <h1>ISSAR BOILERS</h1>
+          <div class="est">est.2006 · Haryana</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#hsn">HSN</a>
+        <a href="#contact" class="btn-contact-nav">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section with video background and logo -->
+  <section id="home" class="hero">
+    <video class="hero-media" autoplay muted loop playsinline poster="https://via.placeholder.com/1920x1080/1a1a1a/b22234?text=Industrial+Background">
+      <source src="crousel video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <!-- Hero logo for stronger brand presence -->
+          <div >
+            <img src="logo.png" alt="Issar Boilers" class="hero-logo-image">
+          </div>
+          <h2>Industrial heating <span class="hero-highlight">solutions</span> since 2006</h2>
+          <p>Manufacturer & trader of oil heaters, steam boilers, hot air generators. High tensile strength, high efficiency. Furnish space & required temp.</p>
+          <div class="hero-cta">
+            <a href="#about" class="btn-primary"><i class="fas fa-chevron-circle-right"></i> Read more</a>
+            <a href="#products" class="btn-outline-light">Our products</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-item"><span>Nature</span><span class="value">Manufacturer</span></div>
+          <div class="hero-card-item"><span>Legal status</span><span class="value">Proprietorship</span></div>
+          <div class="hero-card-item"><span>Employees</span><span class="value">15-20</span></div>
+          <div class="hero-card-item"><span>GST reg</span><span class="value">01-07-2017</span></div>
+          <div class="hero-card-item"><span>GST No.</span><span class="value">06AANPI3120Q1ZI</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- about section -->
+  <section id="about" class="about-section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>Issar Boilers, Haryana</h2>
+        <p>Established in 2006, we are a leading trader and supplier of premium oil heaters, steam boilers, hot air generators, and industrial economizers. Our products are known for high tensile strength and efficiency, made with supreme components and advanced machinery.</p>
+        <span class="about-highlight"><i class="fas fa-building"></i> Proprietorship firm</span>
+      </div>
+      <div class="firm-details">
+        <div class="detail-row"><span>Nature of Business</span><strong>Manufacturer</strong></div>
+        <div class="detail-row"><span>Legal status</span><strong>Proprietorship</strong></div>
+        <div class="detail-row"><span>Annual turnover</span><strong>₹40 Lakh - 1.5 Cr</strong></div>
+        <div class="detail-row"><span>GST registration</span><strong>01-07-2017</strong></div>
+        <div class="detail-row"><span>Employees</span><strong>Upto 10</strong></div>
+        <div class="detail-row"><span>GST number</span><strong>06AANPI3120Q1ZI</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- certifications section -->
+  <section class="certifications-section">
+    <div class="container">
+      <h2>Certifications & Accreditations</h2>
+      <div class="cert-grid">
+        <div class="cert-item">
+          <img src="make in india.png" alt="Make in India">
+          <span>Make in India</span>
+        </div>
+        <div class="cert-item">
+          <img src="bis.png" alt="BIS">
+          <span>BIS Certified</span>
+        </div>
+        <div class="cert-item">
+          <img src="iso.png" alt="ISO">
+          <span>ISO 9001</span>
+        </div>
+        <div class="cert-item">
+          <img src="isi.png" alt="ISI">
+          <span>ISI Mark</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- products section with carousel and detailed table -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <h2>What we offer</h2>
+      
+      <!-- Auto-scrolling image carousel -->
+      <div class="carousel-container" id="productCarousel">
+        <div class="carousel-slides" id="carouselSlides">
+          <div class="carousel-slide">
+            <img src="crousel1.jpg" alt="Industrial Economizers">
+            <div class="carousel-caption">Industrial Economizers – High Heat Recovery</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="crousel2.jpg" alt="Steam Boilers">
+            <div class="carousel-caption">Steam Boilers – Up to 25 bar pressure</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="crousel3.jpg" alt="Hot Air Generators">
+            <div class="carousel-caption">Hot Air Generators – Indirect & Direct</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="crousel4.jpg" alt="Thermic Fluid Heaters">
+            <div class="carousel-caption">Thermic Fluid Heaters – Up to 300°C</div>
+          </div>
+        </div>
+        <button class="carousel-btn prev" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+
+      <!-- Detailed product table -->
+      <table class="product-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Key Features</th>
+            <th>Specifications</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-chimney"></i> Industrial Economizers</td>
+            <td data-label="Key Features">High heat recovery, corrosion resistant, custom design</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Heat recovery:</strong> up to 30%</li>
+                <li><strong>Material:</strong> Carbon steel / SS</li>
+                <li><strong>Application:</strong> Boiler exhaust</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('economizer')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-fire"></i> Steam Boilers</td>
+            <td data-label="Key Features">Watertube design, high pressure, efficient combustion</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Capacity:</strong> 1-20 TPH</li>
+                <li><strong>Pressure:</strong> up to 25 bar</li>
+                <li><strong>Fuel:</strong> coal / gas / oil</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('steam-boiler')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-wind"></i> Hot Air Generators</td>
+            <td data-label="Key Features">Indirect / direct fired, clean hot air</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Temp range:</strong> 50°C – 400°C</li>
+                <li><strong>Efficiency:</strong> 92%</li>
+                <li><strong>Fuel:</strong> diesel / gas / biomass</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('hot-air')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-thermometer-half"></i> Air Free Heaters</td>
+            <td data-label="Key Features">Zero oxygen consumption, ideal for sensitive environments</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Power:</strong> 10-100 kW</li>
+                <li><strong>Application:</strong> paint shops, labs</li>
+                <li><strong>Control:</strong> digital thermostat</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('air-free')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-oil-can"></i> Hot Oil Heaters</td>
+            <td data-label="Key Features">Thermal fluid, uniform heating up to 300°C</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Temp range:</strong> up to 300°C</li>
+                <li><strong>Heating capacity:</strong> 10,000 – 1,000,000 kcal/h</li>
+                <li><strong>Fuel:</strong> gas / oil / electric</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('hot-oil')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-water"></i> Industrial Water Heaters</td>
+            <td data-label="Key Features">Rapid heating, large storage capacity</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Capacity:</strong> 500-5000 L</li>
+                <li><strong>Heat source:</strong> steam / electric</li>
+                <li><strong>Material:</strong> SS316 / MS</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('water-heater')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-chimney"></i> Chimney</td>
+            <td data-label="Key Features">MS/SS insulated, corrosion protection</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Diameter:</strong> 0.5m – 3m</li>
+                <li><strong>Height:</strong> up to 50m</li>
+                <li><strong>Material:</strong> MS / SS with refractory</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('chimney')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+          <tr>
+            <td data-label="Product" class="product-name"><i class="fas fa-burn"></i> Gas Fired Heaters</td>
+            <td data-label="Key Features">Clean combustion, low emissions</td>
+            <td data-label="Specifications">
+              <ul class="product-specs">
+                <li><strong>Output:</strong> 20 – 500 kW</li>
+                <li><strong>Fuel:</strong> natural gas / LPG</li>
+                <li><strong>Efficiency:</strong> >90%</li>
+              </ul>
+            </td>
+            <td data-label="Action"><button class="btn-view" onclick="openModal('gas-fired')"><i class="fas fa-eye"></i> View Details</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Modal overlay for product details -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-content">
+      <span class="modal-close" onclick="closeModal()">&times;</span>
+      <div class="modal-icon" id="modalIcon"><i class="fas fa-industry"></i></div>
+      <h3 class="modal-title" id="modalTitle">Product Title</h3>
+      <span class="modal-badge" id="modalBadge">badge</span>
+      <div class="modal-description" id="modalDesc">
+        Detailed description of the product.
+      </div>
+      <div class="modal-specs" id="modalSpecs">
+        <p><span>Specification 1</span> <span>Value</span></p>
+        <p><span>Specification 2</span> <span>Value</span></p>
+      </div>
+      <p style="color: var(--red); font-weight: 500;"><i class="fas fa-clipboard-list"></i> Furnish space & required temp for custom quote</p>
+    </div>
+  </div>
+
+  <!-- HSN section -->
+  <section id="hsn" class="hsn-section">
+    <div class="container hsn-flex">
+      <div class="hsn-intro">
+        <h3>HSN codes we deal in</h3>
+        <p style="color:#ccc;">Iron, steel, boilers, burners & mechanical appliances</p>
+      </div>
+      <div class="hsn-code-list">
+        <div class="hsn-item"><span class="hsn-pill">7206</span> Iron & non-alloy steel ingots</div>
+        <div class="hsn-item"><span class="hsn-pill">7208</span> Flat-rolled iron/steel ≥600mm</div>
+        <div class="hsn-item"><span class="hsn-pill">84021100</span> Watertube boilers >45 t/h</div>
+        <div class="hsn-item"><span class="hsn-pill">8416</span> Burners, stokers, ash dischargers</div>
+        <div class="hsn-item"><span class="hsn-pill">8479</span> Machines, individual functions</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact section with Google Map -->
+  <section id="contact" class="contact-section">
+    <div class="container contact-wrapper">
+      <div class="contact-details">
+        <h3>Get in touch with us</h3>
+        <div class="contact-line"><i class="fas fa-map-pin"></i> 31st KM Stone, G.T. Road, Kundli, Sonipat-131028, Haryana</div>
+        <div class="contact-line"><i class="fas fa-user-tie"></i> Vikram (Head) · +91 98101 12345</div>
+        <div class="contact-line"><i class="fas fa-phone-alt"></i> Office: +91-130-2245789</div>
+        <div class="contact-line"><i class="fab fa-whatsapp"></i> WhatsApp: +91 98102 33699</div>
+        <div class="manager-card"><i class="fas fa-envelope"></i> sales@issarboilers.co.in</div>
+      </div>
+      <div class="contact-map">
+        <!-- Google Maps iframe embed -->
+        <iframe src="https://maps.google.com/maps?q=31st%20KM%20Stone%20GT%20Road%20Kundli%20Sonipat%20Haryana&output=embed" allowfullscreen="" loading="lazy"></iframe>
+        <a href="https://maps.google.com/?q=31st+KM+Stone+GT+Road+Kundli+Sonipat+Haryana" target="_blank"><i class="fas fa-route"></i> Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div style="margin-bottom: 1rem;">
+      <a href="#home">Home</a> · <a href="#about">About</a> · <a href="#products">Products</a> · <a href="#hsn">HSN</a> · <a href="#contact">Contact</a>
+    </div>
+    <p>© 2025 Issar Boilers (Haryana) — established 2006. GST 06AANPI3120Q1ZI</p>
+  </footer>
+
+  <!-- JavaScript for carousel and modal -->
+  <script>
+    // Carousel functionality
+    const slides = document.querySelectorAll('.carousel-slide');
+    const slidesContainer = document.getElementById('carouselSlides');
+    const dotsContainer = document.getElementById('carouselDots');
+    let currentIndex = 0;
+    const totalSlides = slides.length;
+    let autoSlideInterval;
+
+    // Create dots
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('span');
+      dot.classList.add('dot');
+      dot.addEventListener('click', () => goToSlide(i));
+      dotsContainer.appendChild(dot);
+    }
+    const dots = document.querySelectorAll('.dot');
+    updateDots();
+
+    function updateDots() {
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentIndex);
+      });
+    }
+
+    function goToSlide(index) {
+      if (index < 0) index = totalSlides - 1;
+      if (index >= totalSlides) index = 0;
+      currentIndex = index;
+      slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+      updateDots();
+    }
+
+    function nextSlide() {
+      goToSlide(currentIndex + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentIndex - 1);
+    }
+
+    function startAutoSlide() {
+      autoSlideInterval = setInterval(() => {
+        nextSlide();
+      }, 4000);
+    }
+
+    function stopAutoSlide() {
+      clearInterval(autoSlideInterval);
+    }
+
+    const carousel = document.getElementById('productCarousel');
+    carousel.addEventListener('mouseenter', stopAutoSlide);
+    carousel.addEventListener('mouseleave', startAutoSlide);
+    startAutoSlide();
+
+    // Modal functionality
+    const modal = document.getElementById('productModal');
+    const modalIcon = document.getElementById('modalIcon');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBadge = document.getElementById('modalBadge');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalSpecs = document.getElementById('modalSpecs');
+
+    function closeModal() {
+      modal.classList.remove('active');
+    }
+
+    function openModal(productId) {
+      let title, badge, desc, iconHtml, specsHtml;
+      // Product data
+      if (productId === 'economizer') {
+        title = 'Industrial Economizers';
+        badge = 'high tensile';
+        desc = 'Designed for maximum heat recovery, our economizers preheat feed water using exhaust gases, reducing fuel consumption and increasing overall boiler efficiency.';
+        iconHtml = '<i class="fas fa-chimney"></i>';
+        specsHtml = '<p><span>Heat recovery</span> <span>up to 30%</span></p><p><span>Material</span> <span>Carbon steel / SS</span></p><p><span>Application</span> <span>Boiler exhaust</span></p><p><span>Pressure rating</span> <span>up to 25 bar</span></p>';
+      } else if (productId === 'steam-boiler') {
+        title = 'Steam Boilers';
+        badge = 'watertube';
+        desc = 'High-pressure steam boilers for industrial processes. Designed for efficiency, safety, and reliability. Suitable for a wide range of fuels.';
+        iconHtml = '<i class="fas fa-fire"></i>';
+        specsHtml = '<p><span>Capacity</span> <span>1-20 TPH</span></p><p><span>Pressure</span> <span>up to 25 bar</span></p><p><span>Fuel</span> <span>coal / gas / oil</span></p><p><span>Efficiency</span> <span>88-92%</span></p>';
+      } else if (productId === 'hot-air') {
+        title = 'Hot Air Generators';
+        badge = 'indirect/direct';
+        desc = 'Generate clean hot air for drying, curing, and heating applications. Indirect options available for contamination-free air.';
+        iconHtml = '<i class="fas fa-wind"></i>';
+        specsHtml = '<p><span>Temp range</span> <span>50°C – 400°C</span></p><p><span>Efficiency</span> <span>92%</span></p><p><span>Fuel</span> <span>diesel / gas / biomass</span></p><p><span>Air flow</span> <span>customizable</span></p>';
+      } else if (productId === 'air-free') {
+        title = 'Air Free Heaters';
+        badge = 'zero oxygen';
+        desc = 'Specialized heaters for oxygen‑sensitive environments. No combustion inside the workspace, ensuring safety and product quality.';
+        iconHtml = '<i class="fas fa-thermometer-half"></i>';
+        specsHtml = '<p><span>Power</span> <span>10-100 kW</span></p><p><span>Application</span> <span>paint shops, labs</span></p><p><span>Control</span> <span>digital thermostat</span></p><p><span>Safety</span> <span>flameproof option</span></p>';
+      } else if (productId === 'hot-oil') {
+        title = 'Hot Oil / Thermal Fluid Heaters';
+        badge = 'thermal fluid';
+        desc = 'Uniform heating up to 300°C using thermal oil. Ideal for processes requiring precise temperature control without high pressure.';
+        iconHtml = '<i class="fas fa-oil-can"></i>';
+        specsHtml = '<p><span>Temp range</span> <span>up to 300°C</span></p><p><span>Heating capacity</span> <span>10,000 – 1,000,000 kcal/h</span></p><p><span>Fuel</span> <span>gas / oil / electric</span></p><p><span>Control accuracy</span> <span>±1°C</span></p>';
+      } else if (productId === 'water-heater') {
+        title = 'Industrial Water Heaters';
+        badge = 'rapid heating';
+        desc = 'High-capacity water heaters for continuous hot water supply in industrial facilities, hotels, and institutions.';
+        iconHtml = '<i class="fas fa-water"></i>';
+        specsHtml = '<p><span>Capacity</span> <span>500-5000 L</span></p><p><span>Heat source</span> <span>steam / electric</span></p><p><span>Material</span> <span>SS316 / MS</span></p><p><span>Recovery time</span> <span>fast</span></p>';
+      } else if (productId === 'chimney') {
+        title = 'Chimney';
+        badge = 'MS/SS insulated';
+        desc = 'Industrial chimneys with insulation and corrosion protection. Custom diameters and heights to suit your boiler system.';
+        iconHtml = '<i class="fas fa-chimney"></i>';
+        specsHtml = '<p><span>Diameter</span> <span>0.5m – 3m</span></p><p><span>Height</span> <span>up to 50m</span></p><p><span>Material</span> <span>MS / SS with refractory</span></p><p><span>Insulation</span> <span>rockwool / ceramic</span></p>';
+      } else if (productId === 'gas-fired') {
+        title = 'Gas Fired Heaters';
+        badge = 'clean combustion';
+        desc = 'Direct or indirect gas-fired heaters for space heating or process air. Low emissions and high efficiency.';
+        iconHtml = '<i class="fas fa-burn"></i>';
+        specsHtml = '<p><span>Output</span> <span>20 – 500 kW</span></p><p><span>Fuel</span> <span>natural gas / LPG</span></p><p><span>Efficiency</span> <span>>90%</span></p><p><span>Control</span> <span>modulating burner</span></p>';
+      } else {
+        return;
+      }
+
+      modalIcon.innerHTML = iconHtml;
+      modalTitle.innerText = title;
+      modalBadge.innerText = badge;
+      modalDesc.innerText = desc;
+      modalSpecs.innerHTML = specsHtml;
+
+      modal.classList.add('active');
+    }
+
+    // Close modal when clicking outside
+    window.addEventListener('click', function(e) {
+      if (e.target === modal) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
